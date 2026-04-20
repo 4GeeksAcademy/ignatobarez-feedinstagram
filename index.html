@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Instagram Grid</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-light bg-light px-3">
+  <span class="navbar-brand">Instagram</span>
+
+  <div>
+    <!-- BOTÓN MODAL -->
+    <button class="btn btn-success me-2" data-bs-toggle="modal" data-bs-target="#postModal">
+      Create a new post
+    </button>
+
+    <div class="dropdown d-inline">
+      <button class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown"></button>
+      <ul class="dropdown-menu dropdown-menu-end">
+        <li><a class="dropdown-item" href="#">Profile</a></li>
+        <li><a class="dropdown-item" href="#">Settings</a></li>
+        <li><hr class="dropdown-divider"></li>
+        <li><a class="dropdown-item text-danger" href="#">Logout</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- TABS CENTRADOS CON ICONOS -->
+<ul class="nav nav-tabs justify-content-center mt-3">
+  <li class="nav-item">
+    <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#home">
+      <i class="bi bi-grid-3x3 fs-4"></i>
+    </button>
+  </li>
+  <li class="nav-item">
+    <button class="nav-link" data-bs-toggle="tab" data-bs-target="#profile">
+      <i class="bi bi-square-fill fs-4"></i>
+    </button>
+  </li>
+</ul>
+
+<div class="tab-content">
+
+  <!-- HOME TAB (GALERÍA) -->
+  <div class="tab-pane fade show active" id="home">
+    <div class="container mt-4">
+      <div class="row g-2">
+
+        <div class="col-md-4"><img src="https://placedog.net/400/400" class="w-100" style="height:300px; object-fit:cover;"></div>
+        <div class="col-md-4"><img src="https://placedog.net/401/400" class="w-100" style="height:300px; object-fit:cover;"></div>
+        <div class="col-md-4"><img src="https://placedog.net/402/400" class="w-100" style="height:300px; object-fit:cover;"></div>
+        <div class="col-md-4"><img src="https://placedog.net/403/400" class="w-100" style="height:300px; object-fit:cover;"></div>
+        <div class="col-md-4"><img src="https://placedog.net/404/400" class="w-100" style="height:300px; object-fit:cover;"></div>
+        <div class="col-md-4"><img src="https://placedog.net/405/400" class="w-100" style="height:300px; object-fit:cover;"></div>
+        <div class="col-md-4"><img src="https://placedog.net/406/400" class="w-100" style="height:300px; object-fit:cover;"></div>
+        <div class="col-md-4"><img src="https://placedog.net/407/400" class="w-100" style="height:300px; object-fit:cover;"></div>
+        <div class="col-md-4"><img src="https://placedog.net/408/400" class="w-100" style="height:300px; object-fit:cover;"></div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- PROFILE TAB (LISTA) -->
+  <div class="tab-pane fade" id="profile">
+    <div class="container mt-4">
+
+      <div class="card mb-4">
+        <div class="card-header d-flex justify-content-between">
+          <strong>My Crazy dog Spark!</strong>
+          <span>08/26</span>
+        </div>
+        <img src="https://placedog.net/401/400" class="card-img-top">
+        <div class="card-body">
+          <p><strong>204 Likes</strong></p>
+          <p>This is an example of a very good photo</p>
+        </div>
+      </div>
+
+      <div class="card mb-4">
+        <div class="card-header d-flex justify-content-between">
+          <strong>Another cute dog</strong>
+          <span>08/27</span>
+        </div>
+        <img src="https://placedog.net/402/400" class="card-img-top">
+        <div class="card-body">
+          <p><strong>180 Likes</strong></p>
+          <p>Such a cute dog 🐶</p>
+        </div>
+      </div>
+
+      <div class="card mb-4">
+        <div class="card-header d-flex justify-content-between">
+          <strong>Dog playing outside</strong>
+          <span>08/28</span>
+        </div>
+        <img src="https://placedog.net/403/400" class="card-img-top">
+        <div class="card-body">
+          <p><strong>210 Likes</strong></p>
+          <p>Having fun in the park!</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<!-- MODAL -->
+<div class="modal" id="postModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Create a new post</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <textarea class="form-control mb-3" placeholder="Write a caption..."></textarea>
+        <input type="file" class="form-control">
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button class="btn btn-primary">Save changes</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
